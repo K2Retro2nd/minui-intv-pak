@@ -1,0 +1,15 @@
+{
+  "name": "Intellivision (INTV)",
+  "version": "v0.0.0",
+  "type": "EMU",
+  "description": "Play classic Intellivision games with the FreeINTV core.",
+  "author": "K2Retro2nd",
+  "repo_url": "https://github.com/K2Retro2nd/minui-intv-pak",
+  "release_filename": "INTV.pak.zip",
+  "changelog": {
+    "v0.0.0": "Released"
+  },
+  "platforms": [
+    "tg5040"
+  ]
+}
